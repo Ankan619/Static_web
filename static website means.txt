@@ -1,0 +1,8 @@
+What Is a Static Website?
+A static website is a website that serves pages using a fixed number of pre-built files composed of HTML, CSS, and JavaScript.
+
+A static website has no backend server-side processing and no database. Any “dynamic” functionality associated with the static site is performed on the client side, which means the code is executed in visitors’ browsers rather than on the server.
+
+In non-technical terms, this means that your hosting delivers the website files to visitors’ browsers exactly as those files appear on the server.
+
+What’s more, every single visitor gets the same static file delivered to their browsers, which means largely having the exact same experiences and seeing the exact same content.
